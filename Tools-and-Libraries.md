@@ -24,7 +24,7 @@ This is a brief overview of existing libraries and tools for speech processing.
 
 ## Java Libraries
 
-- [jAudio]: a Digital Signal Processing project built to provide an easy-to-use program for audio feature extraction.
+- [jAudio]: a Digital Signal Processing project built to provide an easy-to-use program for audio feature extraction. See also [jAudioGIT].
 
 
 ## C/C++ Libraries
@@ -39,6 +39,7 @@ This is a brief overview of existing libraries and tools for speech processing.
 [ELAN]: https://tla.mpi.nl/tools/tla-tools/elan/ "ELAN homepage"
 [ELAN2Split]: https://bitbucket.org/dcavar/elan2split "ELAN2split homepage"
 [jAudio]: http://jaudio.sourceforge.net/ "jAudio homepage"
+[jAudioGIT]: https://github.com/dmcennis/jAudioGIT "jAudioGIT homepage"
 [SpeechPy]: https://github.com/astorfi/speechpy "SpeechPy library"
 [pyAudioAnalysis]: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0144610 "pyAudioAnalysis paper"
 [openSMILE]: https://audeering.com/technology/opensmile/ "OpenSMILE library"

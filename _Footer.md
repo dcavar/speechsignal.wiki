@@ -1,1 +1,1 @@
-Speech Signal Processing Notes - (C) 2018 by [Malgosia Cavar] and [Damir Cavar]
+Speech Signal Processing Notes - (C) 2018 by [Malgosia Cavar](http://malgosia.cavar.me/) and [Damir Cavar](http://damir.cavar.me/)

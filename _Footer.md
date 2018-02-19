@@ -1,0 +1,1 @@
+Speech Signal Processing Notes - (C) 2018 by [Malgosia Cavar] and [Damir Cavar]

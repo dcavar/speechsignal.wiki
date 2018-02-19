@@ -8,7 +8,7 @@ This wiki provides information and links related to the project SpeechSignal.
 ## Content
 
 - [[Existing tools and libraries|Tools and Libraries]]
-- Tutorials
+- [[Tutorials|Tutorials]]
 
 
 

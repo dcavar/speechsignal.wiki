@@ -15,7 +15,8 @@ This is a brief overview of existing libraries and tools for speech processing.
 
 ## Python Libraries
 
-- [aubio]: see below under C-libraries
+- [aubio]: see below under C-libraries.
+- [librosa]: a package for music and audio analysis.
 - [pyAudioAnalysis]: an Open-Source Python Library for Audio Signal Analysis.
 - [python-speech-features]: a library for common speech features for ASR including MFCCs and filterbank energies.
 - [SpeechPy]: a Python library for speech signal processing.
@@ -30,6 +31,7 @@ This is a brief overview of existing libraries and tools for speech processing.
 ## C/C++ Libraries
 
 - [aubio]: a tool designed for the extraction of annotations from audio signals.
+- [KALDI]: a toolkit for speech recognition.
 - [openSMILE]: the Munich Versatile and Fast Open-Source Audio Feature Extractor.
 - [YAAFE]: an audio features extraction toolbox.
 
@@ -38,8 +40,10 @@ This is a brief overview of existing libraries and tools for speech processing.
 [aubio]: https://aubio.org/ "aubio homepage"
 [ELAN]: https://tla.mpi.nl/tools/tla-tools/elan/ "ELAN homepage"
 [ELAN2Split]: https://bitbucket.org/dcavar/elan2split "ELAN2split homepage"
+[KALDI]: http://kaldi-asr.org/ "KALDI ASR homepage"
 [jAudio]: http://jaudio.sourceforge.net/ "jAudio homepage"
 [jAudioGIT]: https://github.com/dmcennis/jAudioGIT "jAudioGIT homepage"
+[librosa]: https://github.com/librosa/librosa "librosa Python library"
 [SpeechPy]: https://github.com/astorfi/speechpy "SpeechPy library"
 [pyAudioAnalysis]: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0144610 "pyAudioAnalysis paper"
 [openSMILE]: https://audeering.com/technology/opensmile/ "OpenSMILE library"

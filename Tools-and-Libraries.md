@@ -33,9 +33,9 @@ This is a brief overview of existing libraries and tools for speech processing.
 - [aubio]: a tool designed for the extraction of annotations from audio signals.
 - [KALDI]: a toolkit for speech recognition.
 - [openSMILE]: the Munich Versatile and Fast Open-Source Audio Feature Extractor.
-* * [openSMILE-Manual]: Manual listing all features; Fully compatible with HTK by extracting MFCCs and PLPs.
-* * [openSMILE-tutorial]: Includes detailed explanation of commands and editing the config files.
-* * [openSMILE-commands]: List of common commands for feature extraction
+** [openSMILE-Manual]: Manual listing all features; Fully compatible with HTK by extracting MFCCs and PLPs.
+** [openSMILE-tutorial]: Includes detailed explanation of commands and editing the config files.
+** [openSMILE-commands]: List of common commands for feature extraction
 - [YAAFE]: an audio features extraction toolbox.
 
 

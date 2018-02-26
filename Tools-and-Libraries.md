@@ -21,6 +21,7 @@ This is a brief overview of existing libraries and tools for speech processing.
 - [python-speech-features]: a library for common speech features for ASR including MFCCs and filterbank energies.
 - [SpeechPy]: a Python library for speech signal processing.
 - [YAAFE]: see under C++-libraries below.
+- [openSMILE-py]: see under C++ libraries below.
 
 
 ## Java Libraries
@@ -33,9 +34,9 @@ This is a brief overview of existing libraries and tools for speech processing.
 - [aubio]: a tool designed for the extraction of annotations from audio signals.
 - [KALDI]: a toolkit for speech recognition.
 - [openSMILE]: the Munich Versatile and Fast Open-Source Audio Feature Extractor.
- * [openSMILE-Manual]: Manual listing all features; Fully compatible with HTK by extracting MFCCs and PLPs.
- * [openSMILE-tutorial]: Includes detailed explanation of commands and editing the config files.
- * [openSMILE-commands]: List of common commands for feature extraction
+  * [openSMILE-Manual]: Manual listing all features; Fully compatible with HTK by extracting MFCCs and PLPs.
+  * [openSMILE-tutorial]: Includes detailed explanation of commands and editing the config files.
+  * [openSMILE-commands]: List of common commands for feature extraction
 - [YAAFE]: an audio features extraction toolbox.
 
 
@@ -53,6 +54,7 @@ This is a brief overview of existing libraries and tools for speech processing.
 [openSMILE-Manual]: https://www.audeering.com/research-and-open-source/files/openSMILE-book-latest.pdf "OpenSMILE Manual"
 [openSMILE-tutorial]: http://records.mlab.no/2015/01/05/opensmile-the-munich-open-source-large-scale-multimedia-feature-extractor-a-tutorial-for-version-2-1/ "OpenSMILE Tutorial"
 [openSMILE-commands]: http://ankitshah009.blogspot.com/2015/01/how-to-extract-features-from-opensmile.html "OpenSMILE Commands"
+[openSMILE-py]: https://github.com/naxingyu/opensmile "OpenSMILE Python implementation"
 [Sox]: http://sox.sourceforge.net/Main/HomePage "Sox homepage"
 [Praat]: http://www.fon.hum.uva.nl/praat/ "Praat homepage"
 [python-speech-features]: https://github.com/jameslyons/python_speech_features "Python Speech Features project"

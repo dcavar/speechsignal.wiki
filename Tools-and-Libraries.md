@@ -33,6 +33,9 @@ This is a brief overview of existing libraries and tools for speech processing.
 - [aubio]: a tool designed for the extraction of annotations from audio signals.
 - [KALDI]: a toolkit for speech recognition.
 - [openSMILE]: the Munich Versatile and Fast Open-Source Audio Feature Extractor.
+* * [openSMILE-Manual]: Manual listing all features; Fully compatible with HTK by extracting MFCCs and PLPs.
+* * [openSMILE-tutorial]: Includes detailed explanation of commands and editing the config files.
+* * [openSMILE-commands]: List of common commands for feature extraction
 - [YAAFE]: an audio features extraction toolbox.
 
 
@@ -47,6 +50,9 @@ This is a brief overview of existing libraries and tools for speech processing.
 [SpeechPy]: https://github.com/astorfi/speechpy "SpeechPy library"
 [pyAudioAnalysis]: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0144610 "pyAudioAnalysis paper"
 [openSMILE]: https://audeering.com/technology/opensmile/ "OpenSMILE library"
+[openSMILE-Manual]: https://www.audeering.com/research-and-open-source/files/openSMILE-book-latest.pdf "OpenSMILE Manual"
+[openSMILE-tutorial]: http://records.mlab.no/2015/01/05/opensmile-the-munich-open-source-large-scale-multimedia-feature-extractor-a-tutorial-for-version-2-1/ "OpenSMILE Tutorial"
+[openSMILE-commands]: http://ankitshah009.blogspot.com/2015/01/how-to-extract-features-from-opensmile.html "OpenSMILE Commands"
 [Sox]: http://sox.sourceforge.net/Main/HomePage "Sox homepage"
 [Praat]: http://www.fon.hum.uva.nl/praat/ "Praat homepage"
 [python-speech-features]: https://github.com/jameslyons/python_speech_features "Python Speech Features project"
